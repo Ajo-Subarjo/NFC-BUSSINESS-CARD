@@ -1,10 +1,16 @@
 # NFC CARD
 
-this is a bussiness card or name card nfc based.
+A digital business card built on NFC. 
+what it can do? 
+- it can open direct link to you social media account
+- share contact info
+- your personal data info
+- etc
+
+i use the hacklcub advent assets for the silkscreen because its look cool.
 
 ## BOM
 [View the BOM](BOM.csv)
-
 
 
 ## schematic
