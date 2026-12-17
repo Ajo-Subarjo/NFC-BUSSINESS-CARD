@@ -2,6 +2,11 @@
 
 this is a bussiness card or name card nfc based.
 
+## BOM
+[View the BOM](BOM.csv)
+
+
+
 ## schematic
 ![schematic](schematic.jpg)
 
