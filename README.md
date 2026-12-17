@@ -9,6 +9,9 @@ what it can do?
 
 i use the hacklcub advent assets for the silkscreen because its look cool.
 
+for the gerber file is placed in here: production/NFC_BUSINESS_CARD.zip
+
+
 ## BOM
 [View the BOM](BOM.csv)
 
